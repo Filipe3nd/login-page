@@ -1,0 +1,83 @@
+
+body {
+	background-color: #c7d7ee;
+	display: flex;
+	justify-content: center;
+	align-items: center;
+	margin-top: 100px;
+	font-family: Arial, Helvetica, sans-serif;
+}
+.Login-box {
+	background-color: #FFFFFF;
+	max-width: 400px;
+	border-radius: 15px;
+	width: 100%;
+}
+.Login-header {
+	display: flexbox;
+	flex-direction: column;
+}
+.Login-header h1 {
+	text-align: center;
+	align-self: center;
+}
+.Login-header h2 {
+	align-self: flex-start;
+	text-align: left;
+	margin-left: 72px;
+	margin-bottom: 10px;
+}
+.Login {
+	display: flex;
+	align-items: center;
+	flex-direction: column;
+}
+.Login-p {
+	text-align: left;
+	align-self: flex-start;
+	margin-left: 72px;
+	font-size: 14px;
+}
+.Login-input {
+	width: 250px;
+	height: 34px;
+	border-radius: 6px;
+	border: 1px solid #CCCCCC;
+	padding-left: 15px;
+	color: #111827;
+	font-size: 14px;
+	font-weight: 300;
+}
+.Login-input::placeholder{
+	color: #6b7280;
+	opacity: 1;
+	font-size: 14px;
+
+}
+.Login-button {
+	width: 270px;
+	height: 40px;
+	border-radius: 6px;
+	background-color: #031139 ;
+	border: 1px solid #061746;
+	color: #FFFFFF;
+	font-size: 20px;
+	font-weight: 700;
+	margin-top: 15px;
+}
+.Login-footer p {
+	text-align: center;
+	font-size: 14px;
+}
+.Login-footer a {
+	text-decoration: none;
+	color: #111827;
+	cursor: pointer;
+	transition: 0.2s;
+}
+.Login-footer a:hover {
+	text-decoration: underline;
+	color: #6b7280;
+}
+.error::placeholder {color: #cb2828; opacity: 1;}
+.error {border: 1px solid #cb2828;}
